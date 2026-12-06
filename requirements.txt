@@ -1,0 +1,5 @@
+pettingzoo
+gymnasium
+numpy
+matplotlib
+torch
