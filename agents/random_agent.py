@@ -1,16 +1,12 @@
 """Uniform random baseline agent."""
 
 from __future__ import annotations
-
 from typing import Any
-
-import numpy as np
 from gymnasium import spaces
-
+import numpy as np
 
 class RandomAgent:
     """Samples uniformly among the actions marked valid in its own action mask.
-
     The mask is part of the agent's private observation, so this respects role
     restrictions without knowing anything hidden. The environment still
     validates every action independently.
